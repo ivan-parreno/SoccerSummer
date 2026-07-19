@@ -1,0 +1,21 @@
+.DS_Store
+.RData
+.Rhistory
+
+python/.venv/
+python/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+informe/missfont.log
+
+# Artefactos regenerables
+output/**/overlays/
+output/**/_detect_raw/
+/informe

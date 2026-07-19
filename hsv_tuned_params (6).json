@@ -1,0 +1,299 @@
+{
+  "frame": "image_000001.jpg",
+  "hsv_opencv": {
+    "grass_dark": {
+      "h": [
+        0,
+        179
+      ],
+      "s": [
+        40,
+        217
+      ],
+      "v": [
+        0,
+        187
+      ]
+    },
+    "grass_light": {
+      "h": [
+        0,
+        179
+      ],
+      "s": [
+        0,
+        103
+      ],
+      "v": [
+        0,
+        119
+      ]
+    },
+    "fluorescent": {
+      "h": [
+        0,
+        179
+      ],
+      "s": [
+        58,
+        255
+      ],
+      "v": [
+        193,
+        255
+      ]
+    },
+    "white": {
+      "h": [
+        0,
+        179
+      ],
+      "s": [
+        0,
+        86
+      ],
+      "v": [
+        0,
+        255
+      ]
+    },
+    "black": {
+      "h": [
+        0,
+        179
+      ],
+      "s": [
+        239,
+        255
+      ],
+      "v": [
+        0,
+        255
+      ]
+    }
+  },
+  "postprocess": {
+    "top_band": 0.15,
+    "fluo_wb_near_dist": 95,
+    "grass_dilate": 1,
+    "morph_open": 1,
+    "morph_open_fluo": 1,
+    "morph_close": 9,
+    "min_area": 40,
+    "min_area_fluo": 40,
+    "max_area": 14987,
+    "max_aspect": 4.0,
+    "min_hole_area": 40,
+    "min_fluo_ratio": 0.12,
+    "min_white_ratio": 0.06,
+    "field_dilate": 5,
+    "line_thickness": 12,
+    "line_hough_threshold": 60,
+    "line_min_length": 50,
+    "line_overlap_reject": 0.22,
+    "line_white_area_max": 700,
+    "min_extent": 0.1,
+    "max_player_w": 95,
+    "max_player_h": 130
+  },
+  "detections_discrepancy": [
+    {
+      "team": "fluorescent",
+      "hole_id": 448,
+      "x": 1284,
+      "y": 401,
+      "w": 21,
+      "h": 37,
+      "cx": 1294.5,
+      "cy": 419.5,
+      "area": 556,
+      "fluo_ratio": 0.975,
+      "white_ratio": 0.306,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.716,
+      "source": "grass",
+      "player_size_score": 0.698
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 424,
+      "x": 1098,
+      "y": 312,
+      "w": 14,
+      "h": 28,
+      "cx": 1105.0,
+      "cy": 326.0,
+      "area": 277,
+      "fluo_ratio": 0.978,
+      "white_ratio": 0.551,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.707,
+      "source": "grass",
+      "player_size_score": 0.415
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 439,
+      "x": 1903,
+      "y": 382,
+      "w": 17,
+      "h": 34,
+      "cx": 1911.5,
+      "cy": 399.0,
+      "area": 355,
+      "fluo_ratio": 0.884,
+      "white_ratio": 0.105,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.614,
+      "source": "grass",
+      "player_size_score": 0.591
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 490,
+      "x": 1321,
+      "y": 453,
+      "w": 28,
+      "h": 39,
+      "cx": 1335.0,
+      "cy": 472.5,
+      "area": 587,
+      "fluo_ratio": 0.949,
+      "white_ratio": 0.315,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.538,
+      "source": "grass",
+      "player_size_score": 0.686
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 541,
+      "x": 1579,
+      "y": 622,
+      "w": 31,
+      "h": 54,
+      "cx": 1594.5,
+      "cy": 649.0,
+      "area": 892,
+      "fluo_ratio": 0.904,
+      "white_ratio": 0.17,
+      "black_ratio": 0.002,
+      "line_overlap": 0.0,
+      "extent": 0.533,
+      "source": "grass",
+      "player_size_score": 0.917
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 543,
+      "x": 853,
+      "y": 643,
+      "w": 41,
+      "h": 45,
+      "cx": 873.5,
+      "cy": 665.5,
+      "area": 973,
+      "fluo_ratio": 0.964,
+      "white_ratio": 0.245,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.527,
+      "source": "grass",
+      "player_size_score": 0.618
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 552,
+      "x": 534,
+      "y": 700,
+      "w": 42,
+      "h": 50,
+      "cx": 555.0,
+      "cy": 725.0,
+      "area": 1020,
+      "fluo_ratio": 0.964,
+      "white_ratio": 0.241,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.486,
+      "source": "grass",
+      "player_size_score": 0.71
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 516,
+      "x": 331,
+      "y": 505,
+      "w": 28,
+      "h": 58,
+      "cx": 345.0,
+      "cy": 534.0,
+      "area": 803,
+      "fluo_ratio": 0.939,
+      "white_ratio": 0.235,
+      "black_ratio": 0.0,
+      "line_overlap": 0.003,
+      "extent": 0.494,
+      "source": "grass",
+      "player_size_score": 0.995
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 495,
+      "x": 1002,
+      "y": 462,
+      "w": 24,
+      "h": 58,
+      "cx": 1014.0,
+      "cy": 491.0,
+      "area": 642,
+      "fluo_ratio": 0.879,
+      "white_ratio": 0.405,
+      "black_ratio": 0.002,
+      "line_overlap": 0.0,
+      "extent": 0.461,
+      "source": "grass",
+      "player_size_score": 0.973
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 555,
+      "x": 1152,
+      "y": 732,
+      "w": 46,
+      "h": 39,
+      "cx": 1175.0,
+      "cy": 751.5,
+      "area": 811,
+      "fluo_ratio": 0.94,
+      "white_ratio": 0.265,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.452,
+      "source": "grass",
+      "player_size_score": 0.275
+    },
+    {
+      "team": "fluorescent",
+      "hole_id": 434,
+      "x": 875,
+      "y": 369,
+      "w": 27,
+      "h": 53,
+      "cx": 888.5,
+      "cy": 395.5,
+      "area": 576,
+      "fluo_ratio": 0.878,
+      "white_ratio": 0.574,
+      "black_ratio": 0.0,
+      "line_overlap": 0.0,
+      "extent": 0.403,
+      "source": "grass",
+      "player_size_score": 0.966
+    }
+  ]
+}
